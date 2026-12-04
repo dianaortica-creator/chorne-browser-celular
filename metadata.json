@@ -1,0 +1,6 @@
+{
+  "name": "Chorne Browser",
+  "description": "Navegador web móvil rápido con accesos directos, marcadores, historial y accesos a IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
